@@ -4,15 +4,13 @@
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.4.21-4FC08D?logo=vue.js)](https://vuejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.2.2-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.4-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-5.2.0-646CFF?logo=vite)](https://vitejs.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite)](https://vitejs.dev/)
 
 Bem-vindo ao repositório da Landing Page do advogado Matias Ramão. Este projeto foi desenvolvido para apresentar os serviços jurídicos, a trajetória profissional e os diferenciais do escritório, oferecendo uma experiência moderna, responsiva e de alta performance para os visitantes.
 
 ## 📋 Sobre o Projeto
 
-Esta Landing Page tem como objetivo principal converter visitantes em clientes, fornecendo informações claras sobre as áreas de atuação (Direito do Consumidor, Trabalhista, Cível, Urbanístico) e facilitando o contato através de formulário integrado e WhatsApp
-
-.
+Esta Landing Page tem como objetivo principal converter visitantes em clientes, fornecendo informações claras sobre as áreas de atuação (Direito do Consumidor, Trabalhista, Cível, Urbanístico) e facilitando o contato através de formulário integrado e WhatsApp.
 
 O design foi cuidadosamente elaborado para transmitir profissionalismo, seriedade e acessibilidade, utilizando uma paleta de cores "Gold" (#B08D57) e "Black" para evocar sofisticação e confiança.
 
@@ -45,12 +43,12 @@ O projeto foi construído utilizando as seguintes tecnologias modernas:
 
 -   **[Vue.js 3.4.21](https://vuejs.org/)**: Framework JavaScript progressivo com Composition API
 -   **[TypeScript 5.2.2](https://www.typescriptlang.org/)**: Superset do JavaScript com tipagem estática
--   **[Vite 5.2.0](https://vitejs.dev/)**: Build tool de próxima geração com HMR ultrarrápido
+-   **[Vite 6](https://vitejs.dev/)**: Build tool de próxima geração com HMR ultrarrápido
 -   **[Tailwind CSS 3.4.4](https://tailwindcss.com/)**: Framework CSS utility-first para estilização rápida
 -   **[Vue Router 4.6.3](https://router.vuejs.org/)**: Roteador oficial do Vue.js para SPA
 -   **[VueUse 13.9.0](https://vueuse.org/)**: Composables essenciais para Vue 3
 -   **[Vue Feather 2.0.0](https://github.com/egoist/vue-feather)**: Componente para ícones Feather Icons
--   **[v-mask 1.0.0](https://github.com/probil/v-mask)**: Diretiva para máscaras de input
+-   **[@ssibrahimbas/v-mask 1.0.0](https://www.npmjs.com/package/@ssibrahimbas/v-mask)**: Diretiva para máscaras de input
 
 ## 📂 Estrutura do Projeto
 
@@ -92,7 +90,7 @@ lp-matias-ramao-adv/
 
 ### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) versão 16.x ou superior
+- [Node.js](https://nodejs.org/) versão 18 ou superior
 - npm (incluído com Node.js)
 
 ### Instalação
@@ -191,7 +189,7 @@ npm run preview
 **Solução**: 
 1. Verifique se a porta 5173 está livre
 2. Limpe o cache: `rm -rf node_modules` e `npm install`
-3. Verifique se o Node.js está atualizado: `node --version` (deve ser 16+)
+3. Verifique se o Node.js está atualizado: `node --version` (deve ser 18+)
 
 ### Build falha com erro TypeScript
 
